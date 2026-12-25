@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Oubaid Hlaimi</title>
+  <desc id="d">I build software, and I run the servers it lives on. Networkini, Paris.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3A57"/><stop offset="1" stop-color="#0c2136"/></linearGradient>
+    <style>
+      .s{font-family:Poppins,"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace}
+      .p{fill:none;stroke:#fff;stroke-width:26;stroke-linecap:round;stroke-linejoin:round}
+      @media (prefers-reduced-motion:reduce){.go{display:none}}
+      @media (prefers-reduced-motion:no-preference){.rest{display:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="400" rx="20" fill="url(#bg)"/>
+  <g class="s">
+    <text x="72" y="172" font-size="76" font-weight="700" fill="#fff" letter-spacing="-1.5">Oubaid Hlaimi</text>
+    <text x="74" y="232" font-size="31" fill="#c9d8e6">I build software, and I run the</text>
+    <text x="74" y="274" font-size="31" fill="#c9d8e6">servers it lives on.</text>
+    <text x="74" y="334" font-size="24" font-weight="600" fill="#F5A623">Networkini, Paris</text>
+  </g>
+  <g transform="translate(800 62)">
+    <path class="p" d="M44 238V38L236 238V38"/>
+    <circle cx="44" cy="238" r="21" fill="#fff"/><circle cx="44" cy="38" r="21" fill="#fff"/>
+    <circle cx="236" cy="238" r="21" fill="#fff"/><circle cx="236" cy="38" r="21" fill="#fff"/>
+    <circle class="rest" cx="140" cy="138" r="13" fill="#F5A623"/>
+    <circle class="go" r="13" fill="#F5A623">
+      <animateMotion dur="6s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0.294;0.706;1;0.706;0.294;0" keyTimes="0;0.16;0.34;0.5;0.66;0.84;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" path="M44 238V38L236 238V38"/>
+    </circle>
+  </g>
+</svg>
