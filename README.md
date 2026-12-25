@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Oubaid Hlaimi. I take ideas to production, and keep them running. Cloud, infrastructure, DevOps, SRE, cybersecurity, automation, software and AI. Networkini, Paris.">
+<img src="assets/header.svg" width="100%" alt="Oubaid Hlaimi. I take ideas to production, and keep them running. Cloud, infrastructure, DevOps, SRE, cybersecurity, automation, software and AI. Networkini, Paris.">
 
 I work across the whole chain, from the first idea to a secure service that stays up. I am not tied to one stack: I pick what fits the problem. AI is part of my daily work, and it is built into my own products too.
 
